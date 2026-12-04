@@ -24,6 +24,15 @@ that is not signed with this key. To check a file by hand: `FCPCoop.exe --verify
 Use **"Create bug report"** in FCPCoop, then open a [bug report](../../issues/new/choose) and attach the zip.
 Security problems: please report them [privately](../../security/advisories/new), not as a public issue.
 
+## How this was made
+
+FCPCoop is a **Claude project**: about 95 % of the work – reverse engineering the game, writing the code, testing on
+two PCs and the documentation – was done by Claude (Anthropic's AI, via Claude Code). I (Fridtjof) directed the work,
+made the decisions and tested in the game.
+
+Thanks to u/FlaZaY_29 on r/FCPrimal, whose posts first showed that Far Cry 4's co-op code is still inside Primal and
+inspired this project.
+
 ## Disclaimer
 
 FCPCoop is not made by, affiliated with, or endorsed by Ubisoft. Far Cry is a trademark of Ubisoft Entertainment.
@@ -47,3 +56,5 @@ Alle pakker er signert (nøkkel-id `839228e2f37cb057`); har du fått FCPCoop et 
 Feil rapporteres med «Lag feilrapport» i FCPCoop og [skjemaet her](../../issues/new/choose).
 Ikke laget av, knyttet til eller godkjent av Ubisoft. Krever eget, lovlig kjøpt eksemplar av spillet. Bruk på eget ansvar.
 Alle rettigheter forbeholdt; gratis til personlig bruk.
+FCPCoop er et Claude-prosjekt: rundt 95 % av arbeidet (analyse av spillet, kode, testing og dokumentasjon) er gjort av
+Claude (Anthropic sin KI). Takk til u/FlaZaY_29 på r/FCPrimal for oppdagelsen og ideen.
