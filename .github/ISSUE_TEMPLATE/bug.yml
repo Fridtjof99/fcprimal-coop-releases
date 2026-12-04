@@ -18,12 +18,12 @@ body:
     id: role
     attributes:
       label: "Were you host or client? / Var du vert eller klient?"
-      options: ["Vert / Host", "Klient / Client", "Vet ikke / Don't know"]
+      options: ["Host / Vert", "Client / Klient", "Don't know / Vet ikke"]
   - type: dropdown
     id: os
     attributes:
       label: "System"
-      options: ["Windows 11", "Windows 10", "Linux / Steam Deck", "Annet / Other"]
+      options: ["Windows 11", "Windows 10", "Linux / Steam Deck", "Other / Annet"]
   - type: textarea
     id: what
     attributes:
