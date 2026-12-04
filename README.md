@@ -1,23 +1,49 @@
-# FCPCoop – utgivelser / releases
+# FCPCoop – releases
 
-Uoffisiell co-op-modd for Far Cry Primal (Steam). Dette repoet inneholder KUN ferdige, signerte pakker – ingen
-kildekode. Har du fått FCPCoop et annet sted fra, ikke bruk det.
+Unofficial online co-op mod for **Far Cry Primal** (Steam version). Play the whole game together with a friend.
 
-Alle filer er signert med Ed25519 (nøkkel-id 839228e2f37cb057). «Oppdater»-knappen i FCPCoop installerer ingenting
-som ikke er signert med denne nøkkelen. Manuell sjekk: `FCPCoop.exe --verify-signature <fil>`.
+This repository contains **only signed release packages – no source code**. If you got FCPCoop from anywhere else,
+don't use it.
 
-Installer: last ned FCPCoop-Setup-<versjon>.exe (Windows) eller FCPCoop-Linux-<versjon>.tar.gz (Linux / Steam Deck).
-Veiledning følger med i pakken (BRUKERVEILEDNING.html / USERGUIDE.html).
+## Download and install
 
-Unofficial co-op mod for Far Cry Primal (Steam). This repo holds ONLY signed release packages, no source.
-Releases are Ed25519-signed (key id 839228e2f37cb057); the in-app updater refuses anything else.
+Download from [Releases](../../releases):
 
-Disclaimer: FCPCoop is not made by, affiliated with, or endorsed by Ubisoft. Far Cry is a trademark of Ubisoft
-Entertainment. You need your own legally owned copy of Far Cry Primal. No game files are distributed or modified.
+- **Windows:** `FCPCoop-Setup-<version>.exe`
+- **Linux / Steam Deck:** `FCPCoop-Linux-<version>.tar.gz`
+
+The user guide is included in the package (`USERGUIDE.html`).
+
+## Verify the download
+
+Every package is signed with Ed25519 (key id `839228e2f37cb057`). The in-app **Update** button refuses anything
+that is not signed with this key. To check a file by hand: `FCPCoop.exe --verify-signature <file>`.
+
+## Reporting bugs
+
+Use **"Create bug report"** in FCPCoop, then open a [bug report](../../issues/new/choose) and attach the zip.
+Security problems: please report them [privately](../../security/advisories/new), not as a public issue.
+
+## Disclaimer
+
+FCPCoop is not made by, affiliated with, or endorsed by Ubisoft. Far Cry is a trademark of Ubisoft Entertainment.
+You need your own legally owned copy of Far Cry Primal. No game files are distributed or modified.
 Use at your own risk; provided "as is", without warranty.
-Ansvarsfraskrivelse: ikke laget av, knyttet til eller godkjent av Ubisoft. Du trenger ditt eget, lovlig kjøpte
-eksemplar av spillet. Ingen spillfiler blir distribuert eller endret. Bruk på eget ansvar.
 
-Lisens: alle rettigheter forbeholdt. Gratis å laste ned og bruke til personlig bruk; det er ikke tillatt å
-videredistribuere endrede pakker. / License: all rights reserved. Free to download and use for personal use;
-redistribution of modified packages is not permitted.
+## License
+
+All rights reserved. Free to download and use for personal use; redistribution of modified packages is not
+permitted.
+
+---
+
+### Norsk
+
+Uoffisiell co-op-modd for Far Cry Primal (Steam). Last ned fra [Releases](../../releases): `FCPCoop-Setup-<versjon>.exe`
+(Windows) eller `FCPCoop-Linux-<versjon>.tar.gz` (Linux / Steam Deck). Norsk brukerveiledning følger med
+(`BRUKERVEILEDNING.html`), og programmet bruker norsk automatisk på norsk Windows.
+
+Alle pakker er signert (nøkkel-id `839228e2f37cb057`); har du fått FCPCoop et annet sted fra, ikke bruk det.
+Feil rapporteres med «Lag feilrapport» i FCPCoop og [skjemaet her](../../issues/new/choose).
+Ikke laget av, knyttet til eller godkjent av Ubisoft. Krever eget, lovlig kjøpt eksemplar av spillet. Bruk på eget ansvar.
+Alle rettigheter forbeholdt; gratis til personlig bruk.

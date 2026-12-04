@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "Sikkerhetsproblem / Security issue"
+  - name: "Security issue / Sikkerhetsproblem"
     url: https://github.com/Fridtjof99/fcprimal-coop-releases/security/advisories/new
-    about: "Rapporter privat, ikke som vanlig sak / Report privately, not as a public issue"
+    about: "Report privately, not as a public issue / Rapporter privat"

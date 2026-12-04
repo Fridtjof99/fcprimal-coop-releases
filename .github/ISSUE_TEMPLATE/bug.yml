@@ -1,23 +1,23 @@
-name: "Feilrapport / Bug report"
-description: "Noe virker ikke i FCPCoop / Something doesn't work in FCPCoop"
+name: "Bug report / Feilrapport"
+description: "Something doesn't work in FCPCoop / Noe virker ikke i FCPCoop"
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Takk! Trykk **«Lag feilrapport»** i FCPCoop først. Den lager en zip-fil på skrivebordet (logger, ingen passord eller koder). Dra zip-filen inn i feltet nederst.
         Thanks! Press **"Create bug report"** in FCPCoop first. It puts a zip on your desktop (logs only, no passwords or codes). Drag that zip into the field at the bottom.
+        Takk! Trykk **«Lag feilrapport»** i FCPCoop først. Den lager en zip-fil på skrivebordet (logger, ingen passord eller koder). Dra zip-filen inn i feltet nederst.
   - type: input
     id: version
     attributes:
-      label: "Versjon / Version"
-      description: "Står nederst i FCPCoop-vinduet / Shown at the bottom of the FCPCoop window"
+      label: "Version / Versjon"
+      description: "Shown at the bottom of the FCPCoop window / Står nederst i FCPCoop-vinduet"
     validations:
       required: true
   - type: dropdown
     id: role
     attributes:
-      label: "Var du vert eller klient? / Were you host or client?"
+      label: "Were you host or client? / Var du vert eller klient?"
       options: ["Vert / Host", "Klient / Client", "Vet ikke / Don't know"]
   - type: dropdown
     id: os
@@ -27,12 +27,12 @@ body:
   - type: textarea
     id: what
     attributes:
-      label: "Hva skjedde? / What happened?"
-      description: "Hva gjorde dere, hva skjedde, og hva forventet du? / What were you doing, what happened, what did you expect?"
+      label: "What happened? / Hva skjedde?"
+      description: "What were you doing, what happened, what did you expect? / Hva gjorde dere, hva skjedde, og hva forventet du?"
     validations:
       required: true
   - type: textarea
     id: report
     attributes:
-      label: "Feilrapport (zip) og ev. skjermbilder / Bug report zip and screenshots"
-      description: "Dra filene hit / Drag the files here"
+      label: "Bug report zip and screenshots / Feilrapport (zip) og skjermbilder"
+      description: "Drag the files here / Dra filene hit"
