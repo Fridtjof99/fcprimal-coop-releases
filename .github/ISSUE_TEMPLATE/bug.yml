@@ -1,0 +1,38 @@
+name: "Feilrapport / Bug report"
+description: "Noe virker ikke i FCPCoop / Something doesn't work in FCPCoop"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Takk! Trykk **«Lag feilrapport»** i FCPCoop først. Den lager en zip-fil på skrivebordet (logger, ingen passord eller koder). Dra zip-filen inn i feltet nederst.
+        Thanks! Press **"Create bug report"** in FCPCoop first. It puts a zip on your desktop (logs only, no passwords or codes). Drag that zip into the field at the bottom.
+  - type: input
+    id: version
+    attributes:
+      label: "Versjon / Version"
+      description: "Står nederst i FCPCoop-vinduet / Shown at the bottom of the FCPCoop window"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Var du vert eller klient? / Were you host or client?"
+      options: ["Vert / Host", "Klient / Client", "Vet ikke / Don't know"]
+  - type: dropdown
+    id: os
+    attributes:
+      label: "System"
+      options: ["Windows 11", "Windows 10", "Linux / Steam Deck", "Annet / Other"]
+  - type: textarea
+    id: what
+    attributes:
+      label: "Hva skjedde? / What happened?"
+      description: "Hva gjorde dere, hva skjedde, og hva forventet du? / What were you doing, what happened, what did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: "Feilrapport (zip) og ev. skjermbilder / Bug report zip and screenshots"
+      description: "Dra filene hit / Drag the files here"
